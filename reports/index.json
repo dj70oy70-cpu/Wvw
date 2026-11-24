@@ -9,6 +9,41 @@
   },
   "entries": [
     {
+      "id": "20261122-210020-yqnk",
+      "title": "Shayycormac, Warsworn Immortal",
+      "commanders": [
+        "Shayycormac",
+        "Warsworn Immortal"
+      ],
+      "guild": {
+        "id": "DFCC36EA-31D3-EB11-81AC-95DFE50946EB",
+        "name": "Immortals of the Mîsts",
+        "tag": "IoM"
+      },
+      "dateStart": "2026-11-23T02:00:20.000Z",
+      "dateEnd": "2026-11-23T03:13:43.317Z",
+      "dateLabel": "11/22/2026, 9:00:20 PM - 11/22/2026, 10:13:43 PM",
+      "url": "https://dj70oy70-cpu.github.io/Wvw/?report=20261122-210020-yqnk",
+      "publishedBy": "dj70oy70-cpu",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 39,
+            "color": "#ffffff"
+          },
+          {
+            "name": "World vs World",
+            "value": 14,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 17,
+        "avgEnemySize": 43
+      }
+    },
+    {
       "id": "20261115-213558-5vtx",
       "title": "Warsworn Immortal",
       "commanders": [
