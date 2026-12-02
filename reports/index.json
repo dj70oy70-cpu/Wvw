@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261201-212404-l5yq",
+      "title": "Warsworn Immortal",
+      "commanders": [
+        "Warsworn Immortal"
+      ],
+      "guild": {
+        "id": "DFCC36EA-31D3-EB11-81AC-95DFE50946EB",
+        "name": "Immortals of the Mîsts",
+        "tag": "IoM"
+      },
+      "dateStart": "2026-12-02T02:24:04.000Z",
+      "dateEnd": "2026-12-02T03:08:53.881Z",
+      "dateLabel": "12/1/2026, 9:24:04 PM - 12/1/2026, 10:08:53 PM",
+      "url": "https://dj70oy70-cpu.github.io/Wvw/?report=20261201-212404-l5yq",
+      "publishedBy": "dj70oy70-cpu",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 41,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 23,
+        "avgEnemySize": 38
+      }
+    },
+    {
       "id": "20261130-222034-zdgh",
       "title": "Warsworn Immortal, Zangiéff",
       "commanders": [
