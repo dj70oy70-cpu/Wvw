@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261207-211739-b4uk",
+      "title": "Warsworn Immortal",
+      "commanders": [
+        "Warsworn Immortal"
+      ],
+      "guild": {
+        "id": "DFCC36EA-31D3-EB11-81AC-95DFE50946EB",
+        "name": "Immortals of the Mîsts",
+        "tag": "IoM"
+      },
+      "dateStart": "2026-12-08T02:17:39.000Z",
+      "dateEnd": "2026-12-08T03:26:45.315Z",
+      "dateLabel": "12/7/2026, 9:17:39 PM - 12/7/2026, 10:26:45 PM",
+      "url": "https://dj70oy70-cpu.github.io/Wvw/?report=20261207-211739-b4uk",
+      "publishedBy": "dj70oy70-cpu",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 29,
+            "color": "#64748b"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 1,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 27,
+        "avgEnemySize": 34
+      }
+    },
+    {
       "id": "20261206-211355-ze8s",
       "title": "Warsworn Immortal",
       "commanders": [
