@@ -9,6 +9,45 @@
   },
   "entries": [
     {
+      "id": "20261220-211115-4lgj",
+      "title": "Warsworn Immortal",
+      "commanders": [
+        "Warsworn Immortal"
+      ],
+      "guild": {
+        "id": "DFCC36EA-31D3-EB11-81AC-95DFE50946EB",
+        "name": "Immortals of the Mîsts",
+        "tag": "IoM"
+      },
+      "dateStart": "2026-12-21T02:11:15.000Z",
+      "dateEnd": "2026-12-21T03:23:56.095Z",
+      "dateLabel": "12/20/2026, 9:11:15 PM - 12/20/2026, 10:23:56 PM",
+      "url": "https://dj70oy70-cpu.github.io/Wvw/?report=20261220-211115-4lgj",
+      "publishedBy": "dj70oy70-cpu",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Blue Borderlands",
+            "value": 29,
+            "color": "#3b82f6"
+          },
+          {
+            "name": "Red Borderlands",
+            "value": 6,
+            "color": "#ef4444"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 6,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 12,
+        "avgEnemySize": 25
+      }
+    },
+    {
       "id": "20261215-214614-hafd",
       "title": "Warsworn Immortal",
       "commanders": [
